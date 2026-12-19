@@ -105,8 +105,8 @@ cp -R build/LATrigger_artefacts/Release/AU/LA-Trigger.component ~/Library/Audio/
 
 ### Downloads
 
-GitHub Actions builds every push on Linux, Windows and macOS and uploads ready-to-install archives as
-artifacts. Tagged releases carry all three:
+Release archives (Linux and macOS are built by GitHub Actions for each `v*` tag; the Windows build is
+cross-compiled with clang-cl). Tagged releases carry all three:
 
 - `LA-Trigger-linux-x86_64.tar.gz`: VST3, LV2 and Standalone. Copy them into `~/.vst3` and `~/.lv2`.
 - `LA-Trigger-windows-x64.zip`: VST3. Extract it into `C:\Program Files\Common Files\VST3`.
